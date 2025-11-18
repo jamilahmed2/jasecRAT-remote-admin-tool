@@ -64,9 +64,12 @@ A professional remote administration and system management platform built with m
 `` Access: http://localhost:5173 ``
 
 # 🏗️ Building the Client
-`` pip install pyinstaller websockets psutil pillow pynput pygetwindow watchdog opencv-python gputil wmi ``
 
-`` pip install -r reuirements ``
+* cd `` cd/scripts/`` ``python client_builder.py ``
+
+* OUTPUT: `` navigate to dist folder to see the built exe``
+
+
 
 # 🤝 Contributing
 * We welcome contributions! Here's how:
