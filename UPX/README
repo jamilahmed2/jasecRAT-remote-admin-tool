@@ -1,0 +1,35 @@
+# UPX Installation Guide
+
+# 📦 Executable Compression with UPX
+To build compressed executables with smaller file sizes, you need to install UPX (the Ultimate Packer for eXecutables).
+
+# 🔧 Manual Installation
+* Download UPX from the official website:
+
+* Official GitHub Releases: https://github.com/upx/upx/releases
+
+* Official Website: https://upx.github.io/
+
+* Choose the correct version for your operating system:
+
+* Windows: upx-*-win64.zip
+
+* Linux: upx-*-amd64_linux.tar.xz
+
+* macOS: upx-*-amd64_darwin.tar.xz
+
+# Installation Steps:
+
+# Windows:
+
+* Download upx-*-win64.zip
+* Extract the ZIP file
+* Copy ALL contents to the UPX/ directory in this project
+
+# Linux/macOS:
+
+* Download the tar.xz file
+* tar -xf upx-*-amd64_linux.tar.xz
+
+# Copy the upx binary to the UPX/ directory 
+* cp upx-*/upx UPX/

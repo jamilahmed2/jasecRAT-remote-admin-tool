@@ -1,6 +1,14 @@
 # jasecRAT
 A professional remote administration and system management platform built with modern web technologies.
 
+# Preview 
+
+![alt text](ss/Screenshot3.png)
+
+![alt text](ss/Screenshot1.png)
+
+![alt text](ss/Screenshot2.png)
+
 # Features
 * System Monitoring - CPU, memory, disk, hardware inventory
 
@@ -54,6 +62,11 @@ A professional remote administration and system management platform built with m
 `` python main.py ``
 
 `` Access: http://localhost:5173 ``
+
+# 🏗️ Building the Client
+`` pip install pyinstaller websockets psutil pillow pynput pygetwindow watchdog opencv-python gputil wmi ``
+
+`` pip install -r reuirements ``
 
 # 🤝 Contributing
 * We welcome contributions! Here's how:
